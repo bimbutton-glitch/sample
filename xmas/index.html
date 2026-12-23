@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>크리스마스 연휴 일정표</title>
-<meta name="claude:search" content="12월 23일부터 1월 1일까지의 가족 연휴 일정표. 엄마 근무 시간이 날짜마다 함께 나온다. 날짜 전구를 누르면 그날 할 일로 이동하고, 체크박스로 완료를 표시하며, 아이의 쓰기 읽기 타자 받아쓰기 스티커판을 채운다. 붉은 배경에 전구 줄이 걸린 크리스마스 분위기의 휴가 계획표, 방학 시간표.">
+<meta name="claude:search" content="12월 23일부터 1월 1일까지의 가족 연휴 일정표. 엄마 근무 시간과 엄마에게 물어볼 것이 맨 위에 모여 있다. 날짜 전구를 누르면 그날 할 일로 이동하고, 체크박스로 완료를 표시하며, 아이의 쓰기 읽기 타자 받아쓰기 스티커판을 채운다. 붉은 배경에 전구 줄이 걸린 크리스마스 분위기의 휴가 계획표, 방학 시간표.">
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#210a0e);--ink:light-dark(#2b1013,#fbeeec);--sub:light-dark(#6d4a4d,#d3b0b0);--line:light-dark(#ecd5d3,#54262c);--red:light-dark(#b01e2e,#7d1420);--pink:light-dark(#ffe9e4,#341218);
@@ -37,6 +37,12 @@ label.t{display:grid;grid-template-columns:24px 84px 1fr;gap:10px;padding:11px 0
 label.t input{width:22px;height:22px;margin:2px 0;accent-color:#b01e2e}label.t time{font-weight:700}label.t small{display:block;font-size:14px;color:var(--sub)}
 label.t:has(:checked) div,label.t:has(:checked) time{opacity:.55;text-decoration:line-through}
 .day.wide{grid-column:1/-1}
+.lib{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:28px 56px;align-items:start}
+.k.c{line-height:1.45}.four{display:grid;gap:18px}
+.four h3{font-size:20px}.four .s{color:var(--sub);font-size:14px;margin:4px 0 6px}
+.x{display:grid;grid-template-columns:62px 1fr;gap:8px;border-top:1px solid var(--line);padding:9px 0}.x>span{font-weight:700;font-size:14px;line-height:1.6}
+.x label{display:grid;grid-template-columns:22px 1fr;gap:8px;min-height:30px;cursor:pointer;line-height:1.45}.x input{width:20px;height:20px;margin:1px 0;accent-color:#b01e2e}.x small{display:block;color:var(--sub);font-size:14px}
+.x label:has(:checked) div{opacity:.55;text-decoration:line-through}
 @media(min-width:820px){.wide .list{columns:2;column-gap:56px}.wide label.t{break-inside:avoid}}
 .k{display:grid;grid-template-columns:50px 1fr 1fr;column-gap:12px}
 .k>*{border-top:1px solid var(--line);padding:10px 0}.k>.h{border:0;padding:4px 0 6px;font:400 19px/1.2 Jua,'Noto Sans KR',sans-serif}
@@ -45,6 +51,22 @@ label.t:has(:checked) div,label.t:has(:checked) time{opacity:.55;text-decoration
 .k input{width:20px;height:20px;margin:1px 0;accent-color:#b01e2e}.k small{display:block;font-size:14px;color:var(--sub)}
 .k label:has(:checked) div{opacity:.55;text-decoration:line-through}
 </style>
+<style>
+.memo{background:var(--me);color:#2b1013}.memo p{margin-top:6px}
+.memo .two{margin-top:18px;gap:24px 48px}.memo h3{font-size:21px;margin-bottom:6px}
+.memo dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:7px 16px}.memo dt{font-weight:700}.memo dd{margin:0}
+</style>
+<section class="band memo"><h2>엄마가 볼 것</h2><p>같이 보내는 날과 괜찮은지 물어볼 것만 모았어요.</p>
+<div class="two"><div><h3>같이 보내는 시간</h3><dl>
+<dt>24일 밤</dt><dd>9시에 오면 케이크</dd>
+<dt>25일 종일</dt><dd>광화문 나들이, 6시 호두까기인형, 9시 반쯤 집으로</dd>
+<dt>31일 밤</dt><dd>9시에 둘째 받아쓰기 발표</dd>
+<dt>1일 낮</dt><dd>파주 초리골 눈썰매, 3시쯤 집으로</dd></dl></div>
+<div><h3>괜찮은지 답해주세요</h3><ol>
+<li>24일 아이들 축구는 쉬기</li>
+<li>25일은 차 두고 대중교통, 광장시장에서 낮술 한잔</li>
+<li>28일 녹색어머니와 29일 1시 코칭은 누가 갈지</li>
+<li>1일은 서울 말고 초리골 눈썰매</li></ol></div></div></section>
 <main class="band"><div id="days"></div></main>
 
 <style>
@@ -64,7 +86,6 @@ label.t:has(:checked) div,label.t:has(:checked) time{opacity:.55;text-decoration
 .f{background:var(--red);color:#fff}.f button{min-height:48px;padding:0 22px;border:0;border-radius:99px;background:#ffd23f;color:#2b1013;font:700 16px 'Noto Sans KR',sans-serif;cursor:pointer}.f p{margin-top:12px}.f textarea{width:100%;height:220px;margin-top:14px;font-size:16px}
 </style>
 <section class="band"><div class="two">
-<div><h2>나는 영어만</h2><ul><li><strong>월</strong> 앱 핵심 기능 하나 돌아가게</li><li><strong>화</strong> 앱 첫 버전 완성</li><li><strong>수</strong> 하루 종일 영어 공부</li><li><strong>목</strong> 앱으로 복습하고 불편한 것 고치기</li></ul></div>
 <div><h2>첫째 독후감</h2><ol><li>토요일에 책 읽고 장면 3개 고르기</li><li>느낀 점을 말로 먼저 해보기</li><li>처음, 가운데, 끝 뼈대 쓰기</li><li>일요일에 초안 쓰고 옮겨 쓰기</li></ol></div>
 <div><h2>월~목 가방</h2><ul><li>한글 쓰기 공책, 연필, 지우개</li><li>노트북과 충전기</li><li>영어 문장 적은 종이</li><li>간식, 물, 아이용 이어폰</li></ul></div>
 <div><h2>도서관</h2><ul><li>어린이자료실 09:00~18:00</li><li>금요일과 공휴일 휴관이라 25일, 1일은 닫음</li><li>주말도 같은 시간에 열어요</li><li>3층 카페 10:00~18:00</li></ul></div>
@@ -92,58 +113,21 @@ const D=[
 ['14:30','남는 시간은 읽고 싶은 책','소리 내어 읽기 10분'],
 ['15:30','정리하고 집으로'],
 ['밤','월요일 가방 싸기, 둘째에게 받아쓰기 작전 알려주기']],'c',['첫째','둘째']],
-['d28','12/28','월','study','영어 앱 만드는 날','둘째와 둘이 도서관. 나는 앱 하나만 봅니다.',[
-['9:30','도착, 자리 잡고 오늘 할 것 말하기'],
-['10:00','쓰기 1~15번|짧은 문장','앱|핵심 기능 하나 돌아가게'],
-['11:00','읽기 10분, 쉬기','둘째 읽는 것 들어주기'],
-['11:20','타자 30분|받침 적은 짧은 문장 10개','영어 문장 소리 없이 외우기|노트북은 둘째에게'],
-['12:00','점심 먹고 산책'],
-['13:00','쓰기 16~30번','앱|이어서 만들기'],
-['14:00','읽기 10분, 쉬기','둘째 읽는 것 들어주기'],
-['14:20','받아쓰기 1문장|오늘 쓴 문장에서','문장 불러주고 같이 채점'],
-['15:00','그림책 마음대로 보기','오늘 된 것, 내일 할 것 한 줄씩'],
-['16:00','집으로']],'c',['둘째','나']],
-['d29','12/29','화','study','영어 앱 완성하는 날','오늘 끝나면 앱 첫 버전 완성.',[
-['9:30','도착, 자리 잡고 오늘 할 것 말하기'],
-['10:00','쓰기 1~15번|받침 많은 문장','앱|안 되는 것부터 고치기'],
-['11:00','읽기 10분, 쉬기','둘째 읽는 것 들어주기'],
-['11:20','타자 30분|받침 있는 문장 10개','영어 문장 소리 없이 외우기|노트북은 둘째에게'],
-['12:00','점심 먹고 산책'],
-['13:00','쓰기 16~30번','앱|폰에서 열어보고 다듬기'],
-['14:00','읽기 10분, 쉬기','둘째 읽는 것 들어주기'],
-['14:20','받아쓰기 1문장|오늘 쓴 문장에서','문장 불러주고 같이 채점'],
-['15:00','그림책 마음대로 보기','첫 버전 마감, 더하고 싶은 건 적어만 두기'],
-['16:00','집으로']],'c',['둘째','나']],
-['d30','12/30','수','study','영어 공부하는 날','앱은 고치지 않고 쓰기만 합니다.',[
-['9:30','도착, 자리 잡고 오늘 할 것 말하기'],
-['10:00','쓰기 1~15번|긴 문장','영어 공부|내가 만든 앱으로'],
-['11:00','읽기 10분, 쉬기','둘째 읽는 것 들어주기'],
-['11:20','타자 30분|긴 문장 10개','영어 문장 소리 없이 외우기|노트북은 둘째에게'],
-['12:00','점심 먹고 산책'],
-['13:00','쓰기 16~30번','영어 공부|새 표현 10개로 문장 만들기'],
-['14:00','읽기 10분, 쉬기','둘째 읽는 것 들어주기'],
-['14:20','받아쓰기 1문장|띄어쓰기도 보기','문장 불러주고 같이 채점'],
-['15:00','그림책 마음대로 보기','오늘 표현 10개 다시 떠올리기'],
-['16:00','집으로']],'c',['둘째','나']],
-['d31','12/31','목','study','받아쓰기 시험날','사흘 동안 쓴 문장으로 최종 시험을 봅니다.',[
-['9:30','도착, 자리 잡고 오늘 할 것 말하기'],
-['10:00','틀렸던 문장 다시 쓰기','영어 공부|앱으로 복습'],
-['11:00','읽기 10분, 쉬기','둘째 읽는 것 들어주기'],
-['11:20','타자 30분|시험 문장 섞어 10개','영어 문장 소리 없이 외우기|노트북은 둘째에게'],
-['12:00','점심 먹고 산책'],
-['13:00','시험 문장 5개 연습','앱|쓰면서 불편했던 것 고치기'],
-['14:00','읽기 10분, 쉬기','둘째 읽는 것 들어주기'],
-['14:20','최종 받아쓰기 5문장','문장 불러주고 같이 채점'],
-['15:00','그림책 마음대로 보기','내년 영어 계획 세 줄'],
-['16:00','집으로'],
-['21:00','받아쓰기 결과 자랑하고 책 한 권 읽어주기|엄마 퇴근하면 온 가족 앞에서']],'c',['둘째','나']],
+['d28','12/28','월','study','앱 만드는 날','도서관',[['나','앱 핵심 기능 하나 돌아가게']],'h'],
+['d29','12/29','화','study','앱 완성하는 날','도서관',[['나','안 되는 것 고치고 폰에서 열어보기']],'h'],
+['d30','12/30','수','study','영어 공부하는 날','도서관',[['나','만든 앱으로 공부, 새 표현 10개']],'h'],
+['d31','12/31','목','study','받아쓰기 시험날','도서관',[['나','앱으로 복습하고 불편한 것 고치기'],['21:00','받아쓰기 발표|엄마 퇴근하면 온 가족 앞에서']],'h'],
 ['d01','1/1','금','out','새해 눈썰매','엄마도 쉬고 도서관도 닫는 날. 가까운 데서 놀고 일찍 들어옵니다.',[['10:00','집에서 떡국','눈썰매장에 전화해 오늘 여는지 확인, 031-958-8880'],['11:00','초리골 눈썰매장으로 출발','장갑, 방수 신발, 여벌 양말과 바지'],['12:00','눈썰매 타기','10~17시, 네이버 예매 어른 11,900원, 아이 10,500원. 둘째는 보호자와 유아용 슬로프'],['13:30','간식 먹고 빙어잡기','체험은 요금 별도'],['15:00','집으로'],['17:30','집 근처에서 새해 첫 저녁']],'e']];
 const W={d23:'A',d24:'B',d25:'',d26:'B',d27:'A',d28:'B',d29:'A',d30:'A',d31:'B',d01:''},H={A:'09:30~18:30',B:'11:30~20:30'},M={d28:'아침 녹색어머니, 둘째 방학 시작',d29:'코칭 1시부터'};
+const C=[['9:30','도착, 오늘 할 것 말하기'],['10:00','쓰기 앞 절반','내 할 일'],['11:00','읽기 10분, 쉬기','들어주기'],['11:20','타자 30분','영어 문장 외우기|노트북은 둘째에게'],['12:00','점심 먹고 산책'],['13:00','쓰기 뒤 절반','내 할 일'],['14:00','읽기 10분, 쉬기','들어주기'],['14:20','받아쓰기','문장 불러주고 채점'],['15:00','그림책 마음대로 보기','오늘 한 것 정리'],['16:00','집으로']];
 const N={me:'나만의 날',fam:'가족',study:'공부',out:'나들이',rest:'휴식'};
 const cell=(x,k,c)=>{const[a,b]=x.split('|');return`<label class="${c}"><input type="checkbox" id="${k}" ${S[k]?'checked':''}><div>${a}${b?`<small>${b}</small>`:''}</div></label>`};
 const two=d=>`<div class="k"><span class="h"></span>${d[8].map(n=>`<span class="h">${n}</span>`).join('')}${d[6].map((t,i)=>{const k=d[0]+'c-'+i;return`<time>${t[0]}</time>`+(t[2]?cell(t[1],k+'a','')+cell(t[2],k+'b',''):cell(t[1],k,'both'))}).join('')}</div>`;
 $('bulbs').innerHTML=D.map(d=>`<a href="#${d[0]}" style="--c:var(--${d[3]})"><i></i><b>${d[1].split('/')[1]}<small>${d[2]}</small></b><span>${N[d[3]]}<br>엄마 ${W[d[0]]||'쉼'}</span></a>`).join('');
-$('days').innerHTML=D.map(d=>`<section class="day${/^d(25|01)$/.test(d[0])?' wide':''}" id="${d[0]}" style="--c:var(--${d[3]})"><h2>${d[1]} ${d[2]} <em>${d[4]}</em></h2><p>${d[5]}</p><div class="w"><b>엄마 ${W[d[0]]?W[d[0]]+' 근무':'쉬는 날'}</b>${W[d[0]]?`<span>${H[W[d[0]]]}</span>`:''}${M[d[0]]?`<span>${M[d[0]]}</span>`:''}</div>${d[8]?two(d):'<div class="list">'+d[6].map((t,i)=>{const k=d[0]+(d[7]||'')+'-'+i;return`<label class="t"><input type="checkbox" id="${k}" ${S[k]?'checked':''}><time>${t[0]}</time><div>${t[1]}${t[2]?`<small>${t[2]}</small>`:''}</div></label>`}).join('')+'</div>'}</section>`).join('');
+const dayHtml=d=>`<section class="day${/^d(25|01)$/.test(d[0])?' wide':''}" id="${d[0]}" style="--c:var(--${d[3]})"><h2>${d[1]} ${d[2]} <em>${d[4]}</em></h2><p>${d[5]}</p><div class="w"><b>엄마 ${W[d[0]]?W[d[0]]+' 근무':'쉬는 날'}</b>${W[d[0]]?`<span>${H[W[d[0]]]}</span>`:''}${M[d[0]]?`<span>${M[d[0]]}</span>`:''}</div>${d[8]?two(d):'<div class="list">'+d[6].map((t,i)=>{const k=d[0]+(d[7]||'')+'-'+i;return`<label class="t"><input type="checkbox" id="${k}" ${S[k]?'checked':''}><time>${t[0]}</time><div>${t[1]}${t[2]?`<small>${t[2]}</small>`:''}</div></label>`}).join('')+'</div>'}</section>`;
+const cl=x=>{const[a,b]=x.split('|');return a+(b?`<small>${b}</small>`:'')};
+const grp=()=>{const L=D.filter(d=>d[7]==='h');return`<section class="day wide" id="lib" style="--c:var(--study)"><h2>12/28 월 ~ 12/31 목 <em>둘째와 둘이 도서관</em></h2><p>나흘 모두 같은 시간표로 움직이고, 내 할 일만 날마다 달라집니다. 둘째가 날마다 쓸 문장은 아래 받아쓰기 작전표에 있어요.</p><div class="lib"><div class="k c"><span class="h"></span><span class="h">둘째</span><span class="h">나</span>${C.map(t=>`<time>${t[0]}</time>`+(t[2]?`<div>${cl(t[1])}</div><div>${cl(t[2])}</div>`:`<div class="both">${t[1]}</div>`)).join('')}</div><div class="four">${L.map(d=>`<section id="${d[0]}"><h3>${d[1]} ${d[2]} ${d[4]}</h3><p class="s">엄마 ${W[d[0]]} ${H[W[d[0]]]}${M[d[0]]?'<br>'+M[d[0]]:''}</p>${d[6].map((t,i)=>`<div class="x"><span>${t[0]}</span>${cell(t[1],d[0]+'h-'+i,'')}</div>`).join('')}</section>`).join('')}</div></div></section>`};
+$('days').innerHTML=D.map(d=>d[7]==='h'?(d[0]==='d28'?grp():''):dayHtml(d)).join('');
 $('days').addEventListener('change',e=>{S[e.target.id]=e.target.checked;save()});
 const star='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#b01e2e" d="M12 1.8l3.1 6.6 7.1.9-5.2 5 1.3 7.2L12 18l-6.3 3.5L7 14.3l-5.2-5 7.1-.9z"/></svg>';
 const G=[['쓰기',['짧은 문장 30','받침 문장 30','긴 문장 30','틀린 것 다시']],['읽기',['10분씩 2번','10분씩 2번','10분씩 2번','10분씩 2번']],['타자',['30분 10문장','30분 10문장','30분 10문장','30분 10문장']],['받아쓰기',['1문장','1문장','1문장','최종 5문장']]];
@@ -152,6 +136,6 @@ const cnt=()=>{const n=$('g').querySelectorAll('[aria-pressed=true]').length;$('
 const Q=['월: 하늘에서 하얀 눈이 내려요.','화: 밖이 추워서 장갑을 꼈어요.','수: 아빠와 같이 책을 많이 읽었어요.','목 새 문장: 내일은 새해 첫날이에요.','목 새 문장: 끝까지 해내서 기분이 좋아요.'];
 $('q').innerHTML=Q.map(x=>`<li>${x}</li>`).join('');
 $('g').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S[b.id]=!S[b.id];b.setAttribute('aria-pressed',S[b.id]);save();cnt()});
-$('copy').addEventListener('click',async()=>{const t='크리스마스 연휴 일정표\n\n'+D.map(d=>`[${d[1]} ${d[2]}] ${d[4]}\n엄마 ${W[d[0]]?W[d[0]]+' 근무 '+H[W[d[0]]]:'쉬는 날'}${M[d[0]]?', '+M[d[0]]:''}\n`+d[6].map(x=>`- ${x[0]} `+(d[8]&&x[2]?`${d[8][0]}: ${x[1].split('|')[0]} / ${d[8][1]}: ${x[2].split('|')[0]}`:x[1].split('|')[0])).join('\n')).join('\n\n');
+$('copy').addEventListener('click',async()=>{const t='크리스마스 연휴 일정표\n\n'+D.map(d=>(d[0]==='d28'?'[28~31일 도서관 공통 시간표]\n'+C.map(t=>`- ${t[0]} ${t[1].split('|')[0]}${t[2]?' / 나: '+t[2].split('|')[0]:''}`).join('\n')+'\n\n':'')+`[${d[1]} ${d[2]}] ${d[4]}\n엄마 ${W[d[0]]?W[d[0]]+' 근무 '+H[W[d[0]]]:'쉬는 날'}${M[d[0]]?', '+M[d[0]]:''}\n`+d[6].map(x=>`- ${x[0]} `+(d[8]&&x[2]?`${d[8][0]}: ${x[1].split('|')[0]} / ${d[8][1]}: ${x[2].split('|')[0]}`:x[1].split('|')[0])).join('\n')).join('\n\n');
 try{await navigator.clipboard.writeText(t);$('msg').textContent='복사했습니다.'}catch(e){$('txt').hidden=false;$('txt').value=t;$('txt').select();$('msg').textContent='아래 글을 길게 눌러 복사하세요.'}});
 }</script></body></html>
