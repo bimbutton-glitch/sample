@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>크리스마스 연휴 일정표</title>
-<meta name="claude:search" content="12월 23일부터 1월 1일까지의 가족 연휴 일정표. 날짜 전구를 누르면 그날 할 일로 이동하고, 체크박스로 완료를 표시하며, 둘째의 읽기 쓰기 타자 스티커판을 채운다. 붉은 배경에 전구 줄이 걸린 크리스마스 분위기의 휴가 계획표, 방학 시간표.">
+<meta name="claude:search" content="12월 23일부터 1월 1일까지의 가족 연휴 일정표. 엄마 근무 시간이 날짜마다 함께 나온다. 날짜 전구를 누르면 그날 할 일로 이동하고, 체크박스로 완료를 표시하며, 둘째의 읽기 쓰기 타자 스티커판을 채운다. 붉은 배경에 전구 줄이 걸린 크리스마스 분위기의 휴가 계획표, 방학 시간표.">
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#210a0e);--ink:light-dark(#2b1013,#fbeeec);--sub:light-dark(#6d4a4d,#d3b0b0);--line:light-dark(#ecd5d3,#54262c);--red:light-dark(#b01e2e,#7d1420);--pink:light-dark(#ffe9e4,#341218);
@@ -25,13 +25,14 @@ h1,h2,h3{font-family:Jua,'Noto Sans KR',sans-serif;font-weight:400;line-height:1
 .bulbs span{color:#fff;font-size:14px;margin-top:8px;text-align:center;line-height:1.3}
 @media(max-width:820px){.bulbs{grid-template-columns:repeat(5,minmax(0,1fr))}}
 </style>
-<header class="band hero"><h1>크리스마스 연휴 일정표</h1><p>12월 23일부터 1월 1일까지. 공부하는 날과 노는 날을 섞지 않습니다.</p>
+<header class="band hero"><h1>크리스마스 연휴 일정표</h1><p>12월 23일부터 1월 1일까지. 공부하는 날과 노는 날을 섞지 않습니다. 엄마 근무는 A 09:30~18:30, B 11:30~20:30입니다.</p>
 <nav class="bulbs" id="bulbs" aria-label="날짜 바로가기"></nav></header>
 
 <style>
 #days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:44px 56px}
 .day h2{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:30px}.day h2 em{font:500 14px/1 'Noto Sans KR',sans-serif;background:var(--c);color:#2b1013;padding:8px 12px;border-radius:99px}
 .day>p{color:var(--sub);margin:8px 0 10px}
+.w{display:flex;flex-wrap:wrap;gap:4px 10px;background:var(--pink);border-radius:12px;padding:9px 14px;margin:0 0 10px}.w b{font-weight:700}
 label.t{display:grid;grid-template-columns:24px 84px 1fr;gap:10px;padding:11px 0;border-top:1px solid var(--line);cursor:pointer;min-height:44px}
 label.t input{width:22px;height:22px;margin:2px 0;accent-color:#b01e2e}label.t time{font-weight:700}label.t small{display:block;font-size:14px;color:var(--sub)}
 label.t:has(:checked) div,label.t:has(:checked) time{opacity:.55;text-decoration:line-through}
@@ -46,7 +47,7 @@ label.t:has(:checked) div,label.t:has(:checked) time{opacity:.55;text-decoration
 .g button[aria-pressed=true]{background:var(--me);color:#2b1013;border-style:solid}.g svg{display:block;margin:0 auto 4px;width:30px}
 .g button[aria-pressed=false] svg{opacity:.25}#cnt{margin-top:18px;font:400 22px/1.3 Jua,sans-serif}
 </style>
-<section class="band u"><h2>둘째의 책 읽기 작전</h2><p class="l">목표는 하나. <strong>목요일 저녁, 그림책 한 권을 가족 앞에서 혼자 읽기.</strong> 한 번에 15~20분만 하고 꼭 쉽니다. 끝낼 때마다 칸을 눌러 별을 붙입니다.</p>
+<section class="band u"><h2>둘째의 책 읽기 작전</h2><p class="l">목표는 하나. <strong>목요일 밤, 그림책 한 권을 가족 앞에서 혼자 읽기.</strong> 한 번에 15~20분만 하고 꼭 쉽니다. 끝낼 때마다 칸을 눌러 별을 붙입니다.</p>
 <div class="g" id="g"></div><p id="cnt" aria-live="polite"></p></section>
 
 <style>
@@ -65,24 +66,25 @@ const $=i=>document.getElementById(i),K='xmas-2026';let S={};try{S=JSON.parse(lo
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
 const D=[
 ['d23','12/23','수','rest','축구하고 쉬기','축구가 오늘의 끝. 내일을 위해 힘을 남깁니다.',[['오늘','축구'],['끝나면','씻고 바로 휴식','2차 약속은 잡지 않기'],['자기 전','내일 입지 않을 옷만 눈으로 골라두기']]],
-['d24','12/24','목','me','나 혼자 하루','집안일은 오전 2시간까지만. 다 못 해도 거기서 멈춥니다.',[['아침','아이들 보내고 늦잠'],['10:30','침구 정리','세탁기부터 돌려놓고 시작'],['11:00','옷 정리','남길 것, 버릴 것, 보류 세 더미로'],['12:30','밖에서 혼자 점심','먹고 싶었던 것으로'],['13:30','영어 앱 만들기','기능 하나 정하고 화면까지'],['아이들 오면','축구는 쉬고 집에서 놀기','꼭 가고 싶다고 하면 그때 결정'],['21:00','엄마 도착, 케이크 한 조각']]],
-['d25','12/25','금','fam','크리스마스','공부도 일도 없는 날.',[['아침','다 같이 늦은 아침'],['낮','아이들이 고른 놀이 하나'],['저녁','집에서 같이 저녁 먹고 영화 한 편']]],
-['d26','12/26','토','fam','가족과 준비','다음 주에 쓸 책을 둘째가 직접 고릅니다.',[['오전','도서관에서 그림책 빌리기','글자가 적은 책으로 3~4권'],['오후','가족 시간']]],
+['d24','12/24','목','me','나 혼자 하루','집 정리는 딱 2시간. 다 못 해도 점심 먹으러 나갑니다.',[['11:30까지','늦잠'],['11:30','침구 정리','세탁기부터 돌려놓고 시작'],['12:00','옷 정리','남길 것, 버릴 것, 보류 세 더미로'],['13:00','거실 정리','30분만'],['13:30','점심','먹고 싶었던 것으로'],['14:30','영어 앱 만들기','기능 하나 정하고 화면까지'],['아이들 오면','축구는 쉬고 집에서 놀기','꼭 가고 싶다고 하면 그때 결정'],['21:00','엄마 도착, 케이크 한 조각']],'b'],
+['d25','12/25','금','fam','광화문 크리스마스','술 한잔할 거라 차는 두고 대중교통으로.',[['11:00','교보문고 광화문점','영업 9:30~22:00'],['12:30','광장시장에서 점심과 낮술'],['14:30','청계천 따라 광화문으로 걷기'],['15:30','카페에서 쉬기','공연 전에 간단히 먹어두기'],['17:20','세종문화회관 도착','표 찾기, 아이 나이 확인 서류 챙기기'],['18:00','호두까기인형','쉬는 시간 20분 포함 120분'],['20:00','광화문 마켓과 빛 구경','마켓 17:30~22:30, 청계천 빛초롱 18:00~23:00'],['21:30','집으로']],'b'],
+['d26','12/26','토','fam','가족과 준비','다음 주에 쓸 책을 둘째가 직접 고릅니다.',[['오전','도서관에서 그림책 빌리기','글자가 적은 책으로 3~4권'],['오후','아이들과 집에서 놀기']]],
 ['d27','12/27','일','rest','쉬는 날','다음 주 체력을 채웁니다.',[['낮','집에서 쉬기'],['저녁','공부 가방 싸기'],['자기 전','둘째에게 작전 알려주기','목요일에 책 한 권 혼자 읽기']]],
 ['d28','12/28','월','study','공부 1일차','도서관. 받침 없는 글자부터.',[['10:00','읽기 20분','목표 책을 한 번 읽어보고 막힌 글자 표시'],['10:30','쓰기 15분','막힌 글자 5개만'],['11:00','타자 15분','자음과 모음 자리 찾기'],['11:20','둘째 자유 그림책','아빠는 표 1개 다시 쓰기'],['12:00','점심, 밖에서 뛰어놀기'],['14:00','집에서 자유 놀이','아빠는 영어 30분'],['밤','영어 앱 이어서 1시간']]],
 ['d29','12/29','화','study','공부 2일차','도서관. 쉬운 받침 글자로.',[['10:00','읽기 20분','어제 책 다시, 한 줄씩 번갈아'],['10:30','쓰기 15분','받침 있는 낱말 5개'],['11:00','타자 15분','자기 이름과 가족 이름'],['11:20','둘째 자유 그림책','아빠는 표 1개 다시 쓰기'],['12:00','점심, 밖에서 뛰어놀기'],['14:00','집에서 자유 놀이','아빠는 영어 30분'],['밤','영어 앱 첫 버전 마무리']]],
-['d30','12/30','수','out','서울 나들이','책도 노트북도 두고 갑니다.',[['오전','서울로 출발','실내 과학관, 박물관, 스케이트장 중 둘째가 고르기'],['점심','둘째가 메뉴 읽고 주문'],['오후','간판 글자 찾기 놀이','공부는 이걸로 끝'],['저녁','일찍 귀가']]],
-['d31','12/31','목','study','공부 3일차와 발표','도서관. 월요일보다 얼마나 늘었는지 봅니다.',[['10:00','읽기 20분','목표 책 처음부터 끝까지'],['10:30','쓰기 15분','가족에게 새해 카드 한 줄'],['11:00','타자 15분','카드에 쓴 문장 그대로 치기'],['11:20','둘째 자유 그림책','아빠는 표 1개 다시 쓰기'],['오후','집에서 자유 놀이','아빠는 업무 리뷰 1시간, 영어 30분'],['저녁','둘째 책 읽기 발표회','온 가족 관객']]],
+['d30','12/30','수','out','서울 나들이','책도 노트북도 두고 갑니다.',[['오전','서울로 출발','실내 과학관, 박물관, 스케이트장 중 둘째가 고르기'],['점심','둘째가 메뉴 읽고 주문'],['오후','간판 글자 찾기 놀이','공부는 이걸로 끝'],['저녁','엄마 퇴근에 맞춰 귀가, 같이 저녁']]],
+['d31','12/31','목','study','공부 3일차와 발표','도서관. 월요일보다 얼마나 늘었는지 봅니다.',[['10:00','읽기 20분','목표 책 처음부터 끝까지'],['10:30','쓰기 15분','가족에게 새해 카드 한 줄'],['11:00','타자 15분','카드에 쓴 문장 그대로 치기'],['11:20','둘째 자유 그림책','아빠는 표 1개 다시 쓰기'],['오후','집에서 자유 놀이','아빠는 업무 리뷰 1시간, 영어 30분'],['21:00','둘째 책 읽기 발표회','엄마 퇴근하고 오면 온 가족 관객으로']]],
 ['d01','1/1','금','rest','새해 첫날','쉬면서 한 주를 돌아봅니다.',[['아침','떡국'],['낮','가족 시간'],['저녁','둘째와 다음 책 고르기']]]];
+const W={d23:'A',d24:'B',d25:'',d26:'B',d27:'A',d28:'B',d29:'A',d30:'A',d31:'B',d01:''},H={A:'09:30~18:30',B:'11:30~20:30'},M={d28:'아침 녹색어머니, 둘째 방학 시작',d29:'코칭 1시부터'};
 const N={me:'나만의 날',fam:'가족',study:'공부',out:'나들이',rest:'휴식'};
-$('bulbs').innerHTML=D.map(d=>`<a href="#${d[0]}" style="--c:var(--${d[3]})"><i></i><b>${d[1].split('/')[1]}<small>${d[2]}</small></b><span>${N[d[3]]}</span></a>`).join('');
-$('days').innerHTML=D.map(d=>`<section class="day" id="${d[0]}" style="--c:var(--${d[3]})"><h2>${d[1]} ${d[2]} <em>${d[4]}</em></h2><p>${d[5]}</p>${d[6].map((t,i)=>{const k=d[0]+'-'+i;return`<label class="t"><input type="checkbox" id="${k}" ${S[k]?'checked':''}><time>${t[0]}</time><div>${t[1]}${t[2]?`<small>${t[2]}</small>`:''}</div></label>`}).join('')}</section>`).join('');
+$('bulbs').innerHTML=D.map(d=>`<a href="#${d[0]}" style="--c:var(--${d[3]})"><i></i><b>${d[1].split('/')[1]}<small>${d[2]}</small></b><span>${N[d[3]]}<br>엄마 ${W[d[0]]||'쉼'}</span></a>`).join('');
+$('days').innerHTML=D.map(d=>`<section class="day" id="${d[0]}" style="--c:var(--${d[3]})"><h2>${d[1]} ${d[2]} <em>${d[4]}</em></h2><p>${d[5]}</p><div class="w"><b>엄마 ${W[d[0]]?W[d[0]]+' 근무':'쉬는 날'}</b>${W[d[0]]?`<span>${H[W[d[0]]]}</span>`:''}${M[d[0]]?`<span>${M[d[0]]}</span>`:''}</div>${d[6].map((t,i)=>{const k=d[0]+(d[7]||'')+'-'+i;return`<label class="t"><input type="checkbox" id="${k}" ${S[k]?'checked':''}><time>${t[0]}</time><div>${t[1]}${t[2]?`<small>${t[2]}</small>`:''}</div></label>`}).join('')}</section>`).join('');
 $('days').addEventListener('change',e=>{S[e.target.id]=e.target.checked;save()});
 const star='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#b01e2e" d="M12 1.8l3.1 6.6 7.1.9-5.2 5 1.3 7.2L12 18l-6.3 3.5L7 14.3l-5.2-5 7.1-.9z"/></svg>';
 const G=[['읽기',['막힌 글자 찾기','한 줄씩 번갈아','끝까지 혼자']],['쓰기',['글자 5개','받침 낱말 5개','새해 카드']],['타자',['자리 찾기','이름 치기','문장 치기']]];
 $('g').innerHTML='<span></span><h3>월</h3><h3>화</h3><h3>목</h3>'+G.map((r,a)=>`<h3 class="r">${r[0]}</h3>`+r[1].map((x,b)=>`<button type="button" id="s${a}${b}" aria-pressed="${!!S['s'+a+b]}">${star}${x}</button>`).join('')).join('');
 const cnt=()=>{const n=$('g').querySelectorAll('[aria-pressed=true]').length;$('cnt').textContent=n===9?'별 9개 완성! 발표회 준비 끝':`별 ${n}개, ${9-n}개 남았어요`};cnt();
 $('g').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S[b.id]=!S[b.id];b.setAttribute('aria-pressed',S[b.id]);save();cnt()});
-$('copy').addEventListener('click',async()=>{const t='크리스마스 연휴 일정표\n\n'+D.map(d=>`[${d[1]} ${d[2]}] ${d[4]}\n`+d[6].map(x=>`- ${x[0]} ${x[1]}`).join('\n')).join('\n\n');
+$('copy').addEventListener('click',async()=>{const t='크리스마스 연휴 일정표\n\n'+D.map(d=>`[${d[1]} ${d[2]}] ${d[4]}\n엄마 ${W[d[0]]?W[d[0]]+' 근무 '+H[W[d[0]]]:'쉬는 날'}${M[d[0]]?', '+M[d[0]]:''}\n`+d[6].map(x=>`- ${x[0]} ${x[1]}`).join('\n')).join('\n\n');
 try{await navigator.clipboard.writeText(t);$('msg').textContent='복사했습니다.'}catch(e){$('txt').hidden=false;$('txt').value=t;$('txt').select();$('msg').textContent='아래 글을 길게 눌러 복사하세요.'}});
 }</script></body></html>
