@@ -69,7 +69,7 @@ label.t:has(:checked) div,label.t:has(:checked) time{opacity:.55;text-decoration
 <div><h2>월~목 가방</h2><ul><li>한글 쓰기 공책, 연필, 지우개</li><li>노트북과 충전기</li><li>영어 문장 적은 종이</li><li>간식, 물, 아이용 이어폰</li></ul></div>
 <div><h2>도서관</h2><ul><li>어린이자료실 09:00~18:00</li><li>금요일과 공휴일 휴관이라 25일, 1일은 닫음</li><li>주말도 같은 시간에 열어요</li><li>3층 카페 10:00~18:00</li></ul></div>
 </div></section>
-<footer class="band f"><button id="copy" type="button">일정을 글로 복사</button><p id="msg" aria-live="polite">카카오톡에 붙여넣을 수 있습니다. 체크와 별은 지금 쓰는 기기에만 저장됩니다.</p><textarea id="txt" hidden readonly aria-label="일정 글"></textarea></footer>
+<footer class="band f"><button id="copy" type="button">일정을 글로 복사</button><p id="msg" aria-live="polite">카카오톡에 붙여넣을 수 있습니다. 체크와 별은 누른 기기의 브라우저에 저장됩니다. 다른 기기에는 보이지 않습니다.</p><textarea id="txt" hidden readonly aria-label="일정 글"></textarea></footer>
 <script>{
 const $=i=>document.getElementById(i),K='xmas-2026';let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
@@ -137,7 +137,7 @@ const D=[
 ['15:00','그림책 마음대로 보기','내년 영어 계획 세 줄'],
 ['16:00','집으로'],
 ['21:00','받아쓰기 결과 자랑하고 책 한 권 읽어주기|엄마 퇴근하면 온 가족 앞에서']],'c',['둘째','나']],
-['d01','1/1','금','out','새해 서울 나들이','엄마도 쉬고 도서관도 닫는 날. 박물관은 대부분 쉬어서 밖에서 놉니다.',[['10:30','집에서 떡국'],['12:00','서울로 출발'],['13:00','명동에서 점심'],['14:30','서울광장 스케이트장','1시간 1,000원, 2020년생까지 입장, 회차 시간 확인하고 예약'],['16:00','명동 구경','둘째는 간판 글자 읽기 놀이'],['17:30','연말 조명 보고 집으로']],'c']];
+['d01','1/1','금','out','새해 서울 나들이','엄마도 쉬고 도서관도 닫는 날. 박물관은 대부분 쉬어서 밖에서 놉니다.',[['10:00','집에서 떡국'],['11:30','여의도로 출발'],['13:00','여의도 한강공원 눈썰매장','6,000원씩, 현장 접수, 5시까지. 둘째는 소형 슬로프, 첫째는 대형 가능'],['15:30','명동으로 이동, 이른 저녁'],['17:00','명동 구경과 연말 조명','둘째는 간판 글자 읽기 놀이'],['18:30','집으로']],'d']];
 const W={d23:'A',d24:'B',d25:'',d26:'B',d27:'A',d28:'B',d29:'A',d30:'A',d31:'B',d01:''},H={A:'09:30~18:30',B:'11:30~20:30'},M={d28:'아침 녹색어머니, 둘째 방학 시작',d29:'코칭 1시부터'};
 const N={me:'나만의 날',fam:'가족',study:'공부',out:'나들이',rest:'휴식'};
 const cell=(x,k,c)=>{const[a,b]=x.split('|');return`<label class="${c}"><input type="checkbox" id="${k}" ${S[k]?'checked':''}><div>${a}${b?`<small>${b}</small>`:''}</div></label>`};
