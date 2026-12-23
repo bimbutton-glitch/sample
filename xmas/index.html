@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>크리스마스 연휴 일정표</title>
-<meta name="claude:search" content="12월 23일부터 1월 1일까지의 가족 연휴 일정표. 엄마 근무 시간과 엄마에게 물어볼 것이 맨 위에 모여 있다. 날짜 전구를 누르면 그날 할 일로 이동하고, 체크박스로 완료를 표시하며, 아이의 쓰기 읽기 타자 받아쓰기 스티커판을 채운다. 붉은 배경에 전구 줄이 걸린 크리스마스 분위기의 휴가 계획표, 방학 시간표.">
+<meta name="claude:search" content="12월 23일부터 1월 1일까지의 가족 연휴 일정표. 엄마 근무 시간과 다 같이 보내는 시간이 맨 위에 모여 있다. 날짜 전구를 누르면 그날 할 일로 이동하고, 체크박스로 완료를 표시하며, 아이의 쓰기 읽기 타자 받아쓰기 스티커판을 채운다. 붉은 배경에 전구 줄이 걸린 크리스마스 분위기의 휴가 계획표, 방학 시간표.">
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#210a0e);--ink:light-dark(#2b1013,#fbeeec);--sub:light-dark(#6d4a4d,#d3b0b0);--line:light-dark(#ecd5d3,#54262c);--red:light-dark(#b01e2e,#7d1420);--pink:light-dark(#ffe9e4,#341218);
@@ -56,16 +56,12 @@ label.t:has(:checked) div,label.t:has(:checked) time{opacity:.55;text-decoration
 .memo .two{margin-top:18px;gap:24px 48px}.memo h3{font-size:21px;margin-bottom:6px}
 .memo dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:7px 16px}.memo dt{font-weight:700}.memo dd{margin:0}
 </style>
-<section class="band memo"><h2>엄마가 볼 것</h2><p>같이 보내는 날과 괜찮은지 물어볼 것만 모았어요.</p>
-<div class="two"><div><h3>같이 보내는 시간</h3><dl>
+<section class="band memo"><h2>엄마가 볼 것</h2><p>같이 보내는 시간만 모았어요.</p>
+<div class="two"><div><dl>
 <dt>24일 밤</dt><dd>9시에 오면 케이크</dd>
-<dt>25일 종일</dt><dd>광화문 나들이, 6시 호두까기인형, 9시 반쯤 집으로</dd>
+<dt>25일 종일</dt><dd>대중교통으로 광화문 나들이, 6시 호두까기인형, 9시 반쯤 집으로</dd>
 <dt>1일 낮</dt><dd>파주 초리골 눈썰매, 3시쯤 집으로</dd></dl></div>
-<div><h3>괜찮은지 답해주세요</h3><ol>
-<li>24일 아이들 축구는 쉬기</li>
-<li>25일은 차 두고 대중교통, 광장시장에서 낮술 한잔</li>
-<li>28일 녹색어머니와 29일 1시 코칭은 누가 갈지</li>
-<li>1일은 서울 말고 초리골 눈썰매</li></ol></div></div></section>
+</div></section>
 <main class="band"><div id="days"></div></main>
 
 <style>
@@ -94,8 +90,8 @@ label.t:has(:checked) div,label.t:has(:checked) time{opacity:.55;text-decoration
 const $=i=>document.getElementById(i),K='xmas-2026';let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
 const D=[
-['d23','12/23','수','rest','축구하고 쉬기','축구가 오늘의 끝. 내일을 위해 힘을 남깁니다.',[['오늘','축구'],['끝나면','씻고 바로 휴식','2차 약속은 잡지 않기'],['자기 전','내일 입지 않을 옷만 눈으로 골라두기']]],
-['d24','12/24','목','me','나 혼자 하루','집 정리는 딱 2시간. 다 못 해도 점심 먹으러 나갑니다.',[['11:30까지','늦잠'],['11:30','침구 정리','세탁기부터 돌려놓고 시작'],['12:00','옷 정리','남길 것, 버릴 것, 보류 세 더미로'],['13:00','거실 정리','30분만'],['13:30','점심','먹고 싶었던 것으로'],['14:30','영어 앱 만들기','기능 하나 정하고 화면까지'],['15:00','케이크 사 오기','밤에 먹을 것, 들어오면 냉장고에'],['아이들 오면','축구는 쉬고 집에서 놀기','꼭 가고 싶다고 하면 그때 결정'],['21:00','엄마 도착, 케이크 한 조각']],'b2'],
+['d23','12/23','수','rest','축구하고 쉬기','축구가 오늘의 끝. 내일을 위해 힘을 남깁니다.',[['19:00','축구','9시까지'],['21:00','씻고 바로 휴식','2차 약속은 잡지 않기'],['자기 전','내일 입지 않을 옷만 눈으로 골라두기']]],
+['d24','12/24','목','me','나 혼자 하루','집 정리는 딱 2시간. 다 못 해도 점심 먹으러 나갑니다.',[['11:30까지','늦잠'],['11:30','침구 정리','세탁기부터 돌려놓고 시작'],['12:00','옷 정리','남길 것, 버릴 것, 보류 세 더미로'],['13:00','거실 정리','30분만'],['13:30','점심','먹고 싶었던 것으로'],['14:30','영어 앱 만들기','기능 하나 정하고 화면까지'],['15:00','케이크 사 오기','밤에 먹을 것, 들어오면 냉장고에'],['저녁','아이들 축구','따라갈지는 그날 컨디션 보고'],['21:00','엄마 도착, 케이크 한 조각']],'b2'],
 ['d25','12/25','금','fam','광화문 크리스마스','술 한잔할 거라 차는 두고 대중교통으로.',[['11:00','교보문고 광화문점','영업 9:30~22:00'],['12:30','광장시장에서 점심과 낮술'],['14:30','청계천 따라 광화문으로 걷기'],['15:30','카페에서 쉬기','공연 전에 간단히 먹어두기'],['17:20','세종문화회관 도착','표 찾기, 아이 나이 확인 서류 챙기기'],['18:00','호두까기인형','쉬는 시간 20분 포함 120분'],['20:00','광화문 마켓과 빛 구경','마켓 17:30~22:30, 청계천 빛초롱 18:00~23:00'],['21:30','집으로']],'b'],
 ['d26','12/26','토','study','셋이 도서관','아빠, 첫째, 둘째. 어린이자료실은 6시까지.',[
 ['10:00','독후감 책 고르기','이번 주 그림책 3권 고르기'],
